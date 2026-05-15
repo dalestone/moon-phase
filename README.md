@@ -11,11 +11,11 @@ A small 3D Bevy simulation that shows:
 
 ### Earth View
 
-![Earth view preview](assets/screenshots/earth-view.svg)
+![Earth view preview](assets/screenshots/real-earth-view.png)
 
 ### Orbit Overview
 
-![Orbit overview preview](assets/screenshots/orbit-view.svg)
+![Orbit overview preview](assets/screenshots/real-orbit-view.png)
 
 ## Features
 
